@@ -1,0 +1,18 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>TradeStation OAuth Callback</title>
+</head>
+<body>
+  <h1>TradeStation Auth Code</h1>
+  <p id="code">Waiting for code…</p>
+  <script>
+    const params = new URLSearchParams(window.location.search);
+    const code = params.get('code');
+    document.getElementById('code').textContent = code 
+      ? `Auth Code: ${code}` 
+      : '⚠️ No code found';
+  </script>
+</body>
+</html>
